@@ -1,0 +1,6 @@
+# Never publish the music: the track is not ours to redistribute
+*.mp3
+*.wav
+*.ogg
+track.js
+.DS_Store
